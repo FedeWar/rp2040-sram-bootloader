@@ -30,3 +30,6 @@ clean:
 
 dump:
 	arm-none-eabi-objdump -hSD $(BUILDDIR)/$(EXE) > $(BUILDDIR)/$(EXE:.elf=.objdump)
+
+load:
+	$(PICOSDK)/../../picotool/picotool load -x "$(BUILDDIR)/$(UF2)" -t uf2
