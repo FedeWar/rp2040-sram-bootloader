@@ -11,7 +11,7 @@ SECTIONS
 	{
 		. = ORIGIN(RAM);
 		KEEP(*(.boot_entry*));
-		KEEP(*(.boot_utils*));
+		*(.boot_utils*);
 		. = ORIGIN(RAM) + LENGTH(RAM) - 0x04;
 		KEEP(*(.crc*));
 	} > RAM AT > FLASH
