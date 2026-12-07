@@ -5,4 +5,4 @@
  *      Author: feder
  */
 
-__attribute__((used, section(".crc"))) const unsigned char crc[4] = {0x36, 0xa7, 0xc3, 0xd0};
+__attribute__((used, section(".crc"))) const unsigned char crc[4] = {0x30, 0x5d, 0x4e, 0x35};
