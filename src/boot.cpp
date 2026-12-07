@@ -11,7 +11,7 @@
 BOOT_ENTRY void boot()
 {
 	setup_ssi();
-	flash_read_data(FLASH_START, (uint8_t*) FLASH_DEST, FLASH_SIZE);
+	flash_read_data(FLASH_START, (uint32_t*) FLASH_DEST, FLASH_SIZE);
 
 	void (*main)(void) = (void (*)()) (FLASH_DEST | 1);
 	main();

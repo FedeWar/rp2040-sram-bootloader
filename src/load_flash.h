@@ -21,4 +21,4 @@
 } outover_t;*/
 
 BOOT_FUNC void setup_ssi();
-BOOT_FUNC void flash_read_data(uint32_t addr, uint8_t* rx, const size_t count);
+BOOT_FUNC void flash_read_data(uint32_t addr, uint32_t* rx, const size_t count);
