@@ -10,6 +10,7 @@
 // ARM
 
 #define BOOT_FUNC extern "C" __attribute__((section(".boot_utils")))
+#define BOOT_FUNC_INLINE extern "C" __attribute__((section(".boot_utils"))) __force_inline
 #define BOOT_ENTRY extern "C" __attribute__((section(".boot_entry"), noreturn))
 
 #define FLASH_SIZE 1024
